@@ -1,5 +1,3 @@
-# galaxy-redshift-ml
-Estimating galaxy redshifts from SDSS colours with Random Forest
 # Estimating Galaxy Redshifts from Colours with Machine Learning
 
 Khadejah Al-Salem 2026
@@ -43,3 +41,8 @@ Measuring a galaxy's redshift precisely requires a spectrum, which is slow to ob
 ## How to run
 
 Open the notebook in Google Colab and choose **Run all**. It downloads the data through `astroquery`.
+
+## Acknowledgements
+
+Data: Sloan Digital Sky Survey (www.sdss.org).
+I built this as a learning project with coding help from an AI assistant (Claude). I ran the analysis and interpreted the results.
