@@ -1,6 +1,6 @@
 # Estimating Galaxy Redshifts from Colours with Machine Learning
 
-Khadejah Al-Salem 2026
+Khadijah Al-Salem 2026
 
 ## Problem
 
